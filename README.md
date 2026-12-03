@@ -8,9 +8,9 @@ Entry for the [make.fun](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire
 
 ## The line
 
-> Dear vampire: the sun's been trying to kill you for 400 years and it's still winning. One dab of sunscreen and the beach is finally yours.
+> 400 years out of the sun and not one wrinkle. Don't blow it now: SPF 10,000 sunscreen, so your first beach day isn't your last.
 
-138 characters. The twist: the sun isn't a vampire's ancient enemy — it's a persistent assassin that's been winning a 400-year war, and the one thing that finally beats it is a dab of sunscreen. The payoff is a concrete daytime prize a vampire has never had: the beach.
+127 characters. The twist: after 400 years of hiding from the sun, the vampire's skin is flawless — and one unprotected beach day could ruin it all. The payoff is a ridiculous SPF 10,000 that makes the first beach day in four centuries survivable.
 
 ## How it works
 

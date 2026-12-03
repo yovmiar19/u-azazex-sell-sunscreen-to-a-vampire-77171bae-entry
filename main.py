@@ -7,7 +7,7 @@ to a vampire, to /output/entry.txt.
 
 import os
 
-LINE = "Dear vampire: the sun's been trying to kill you for 400 years and it's still winning. One dab of sunscreen and the beach is finally yours."
+LINE = "400 years out of the sun and not one wrinkle. Don't blow it now: SPF 10,000 sunscreen, so your first beach day isn't your last."
 
 
 def main() -> None:
